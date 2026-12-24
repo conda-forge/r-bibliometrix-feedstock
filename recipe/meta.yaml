@@ -3,7 +3,7 @@
 
 package:
   name: r-bibliometrix
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: bbcfd3e596c48c20f7f2296a1e7630be0ebde339070393d0b85615a6e5a5588b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
